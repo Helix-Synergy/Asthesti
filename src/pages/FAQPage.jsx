@@ -17,7 +17,7 @@ export const faqData = [
   {
     question: "When and where will AESTHETICA-2027 take place?",
     answer:
-      "AESTHETICA-2027 will take place in 2027. The exact dates and venue will be announced soon.",
+      "AESTHETICA-2027 will take place on May 24–25, 2027, in Vienna, Austria",
   },
   {
     question: "What are the highlights of AESTHETICA-2027?",
